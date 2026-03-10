@@ -1,0 +1,356 @@
+/* Variables de color y tipografía */
+:root {
+  --color-bg: #f9f6f0;
+  --color-surface: #ffffff;
+  --color-text-main: #2c2a29;
+  --color-text-muted: #6b6561;
+  --color-accent: #c2a878;
+  --color-accent-hover: #ab9260;
+  --color-error: #c4150f;
+  --color-success: #157018;
+  --color-border: #e8e2da;
+  --color-nude-pink: #e6d5ce;
+
+  --font-heading: "Playfair Display", serif;
+  --font-body: "Montserrat", sans-serif;
+
+  --radius: 8px;
+  --shadow: 0 15px 35px rgba(0, 0, 0, 0.05);
+  --transition: all 0.3s ease;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text-main);
+  font-family: var(--font-body);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Layout */
+.page-wrapper {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+/* Header */
+.main-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.brand-logo {
+  font-family: var(--font-heading);
+  font-size: 3rem;
+  font-weight: 600;
+  letter-spacing: 2px;
+  color: var(--color-text-main);
+  margin-bottom: 10px;
+}
+
+.brand-tagline {
+  font-size: 1rem;
+  color: var(--color-text-muted);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* Container */
+.form-container {
+  background-color: var(--color-surface);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 50px;
+}
+
+/* Sections */
+.form-section {
+  margin-bottom: 40px;
+}
+
+.section-title {
+  font-family: var(--font-heading);
+  font-size: 2rem;
+  margin-bottom: 5px;
+  color: var(--color-text-main);
+}
+
+.section-subtitle {
+  font-size: 0.95rem;
+  color: var(--color-text-muted);
+  margin-bottom: 30px;
+}
+
+.section-divider {
+  border: 0;
+  height: 1px;
+  background-color: var(--color-border);
+  margin: 40px 0;
+}
+
+/* Grids */
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+}
+
+.full-width {
+  grid-column: 1 / -1;
+}
+
+/* Inputs */
+.input-group {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  font-weight: 500;
+  font-size: 0.9rem;
+  margin-bottom: 8px;
+  color: var(--color-text-main);
+}
+.survey-question label {
+  font-family: var(--font-body);
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="date"],
+input[type="tel"],
+select,
+textarea {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  background-color: #fafafa;
+  transition: var(--transition);
+}
+
+textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: var(--color-accent);
+  box-shadow: 0 0 0 3px rgba(194, 168, 120, 0.2);
+  background-color: var(--color-surface);
+}
+
+/* Validez visual */
+input.valid,
+select.valid,
+textarea.valid {
+  border-color: var(--color-success);
+  background-color: rgba(76, 175, 80, 0.02);
+}
+
+input.invalid,
+select.invalid,
+textarea.invalid {
+  border-color: var(--color-error);
+  background-color: rgba(217, 83, 79, 0.02);
+}
+
+.error-message {
+  color: var(--color-error);
+  font-size: 0.8rem;
+  margin-top: 5px;
+  min-height: 16px;
+  display: block;
+}
+
+/* Checkbox & Radio Styles */
+.checkbox-group {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.checkbox-group a {
+  color: var(--color-accent);
+  text-decoration: none;
+  font-weight: 500;
+}
+.checkbox-group a:hover {
+  text-decoration: underline;
+}
+
+.checkbox-group input[type="checkbox"],
+.radio-option input[type="radio"],
+.checkbox-option input[type="checkbox"] {
+  margin-top: 4px;
+  accent-color: var(--color-accent);
+  cursor: pointer;
+  width: 18px;
+  height: 18px;
+}
+
+.checkbox-group label {
+  font-weight: 400;
+  cursor: pointer;
+  line-height: 1.5;
+}
+
+/* Survey Layout */
+.survey-container {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.survey-question {
+  background-color: #fafafa;
+  padding: 25px;
+  border-radius: var(--radius);
+  border: 1px solid var(--color-border);
+  transition: var(--transition);
+}
+
+.survey-question:hover {
+  border-color: var(--color-nude-pink);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.03);
+}
+
+.question-text {
+  font-family: var(--font-heading);
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+  color: var(--color-text-main);
+  display: block;
+}
+
+.options-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.radio-option,
+.checkbox-option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.95rem;
+}
+
+.radio-option label,
+.checkbox-option label {
+  margin-bottom: 0;
+  font-weight: 400;
+}
+
+/* Buttons */
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.btn {
+  padding: 14px 28px;
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: 1rem;
+  border: none;
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: var(--transition);
+  letter-spacing: 0.5px;
+}
+
+.btn-primary {
+  background-color: var(--color-accent);
+  color: white;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background-color: var(--color-accent-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(194, 168, 120, 0.3);
+}
+
+.btn-primary:disabled {
+  background-color: #d3c9b8;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: var(--color-text-main);
+  border: 1px solid var(--color-border);
+}
+
+.btn-secondary:hover {
+  background-color: #f0ebe1;
+}
+
+/* Response Messages */
+.success-message {
+  margin-top: 25px;
+  padding: 20px;
+  border-radius: var(--radius);
+  text-align: center;
+  font-weight: 500;
+  transition: var(--transition);
+}
+
+.success-message.success {
+  background-color: rgba(21, 112, 24, 0.1);
+  color: var(--color-success);
+  border: 1px solid rgba(21, 112, 24, 0.3);
+}
+
+.success-message.error {
+  background-color: rgba(196, 21, 15, 0.1);
+  color: var(--color-error);
+  border: 1px solid rgba(196, 21, 15, 0.3);
+}
+
+.hidden {
+  display: none;
+}
+
+.main-footer {
+  text-align: center;
+  margin-top: 40px;
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+  .form-container {
+    padding: 30px 20px;
+  }
+  .brand-logo {
+    font-size: 2.2rem;
+  }
+  .form-actions {
+    flex-direction: column-reverse;
+  }
+  .btn {
+    width: 100%;
+  }
+}

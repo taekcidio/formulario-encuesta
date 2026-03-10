@@ -1,0 +1,82 @@
+[BASE DE DATOS SIMULADA - PROYECTO FORMULARIO]
+Plataforma: Maison Émeraude (Moda y Lujo)
+Autor: Proyecto HTML5/CSS3/Vanilla JS
+
+
+=== MÓDULO DE ENCUESTA (CONOCIMIENTO DE ALTA COSTURA) ===
+CATEGORÍAS:
+1. Historia de la Alta Costura
+2. Directores Creativos y Diseñadores
+3. Vocabulario y Términos Técnicos
+4. Materiales y Construcción
+5. Eventos, Cultura y Actualidad
+
+=== PREGUNTAS (50 TOTALES) ===
+
+[Categoría: Historia de la Alta Costura]
+P01. ¿Quién es considerado el 'padre de la alta costura'? (Radio)
+P02. ¿En qué año presentó Christian Dior su icónica colección 'New Look'? (Select)
+P03. ¿Qué diseñadora liberó a la mujer del corsé? (Radio)
+P04. Identifica las casas de moda que nacieron en Italia: (Checkbox)
+P05. ¿Quién inventó el corte al bies (bias cut)? (Radio)
+P06. ¿Qué diseñador japonés revolucionó París en los años 80 con su deconstrucción y colores enteros? (Text)
+P07. La 'Chambre Syndicale de la Haute Couture' se fundó en: (Radio)
+P08. ¿A quién se le atribuye la popularización del 'Little Black Dress' (LBD)? (Radio)
+P09. El movimiento 'Youthquake' de los años 60 fue promovido por una editora de Vogue llamada: (Select)
+P10. Mary Quant es ampliamente reconocida por popularizar qué prenda: (Radio)
+
+[Categoría: Directores Creativos y Diseñadores]
+P11. ¿Quién sucedió a Alexander McQueen como director creativo tras su fallecimiento? (Radio)
+P12. Karl Lagerfeld fue director creativo de qué casas de moda legendarias al mismo tiempo? (Select)
+P13. ¿Qué diseñador belga fundó una marca epónima y se le asocia a los 'Siete de Amberes' aunque no formaba parte oficial? (Text)
+P14. ¿Quién es el creador del 'Le Smoking', el esmoquin para mujer (1966)? (Radio)
+P15. ¿Qué diseñador introdujo el estilo 'grunge' a la moda de pasarela en 1992 para Perry Ellis? (Radio)
+P16. Selecciona a los diseñadores que han sido directores creativos de Dior: (Checkbox)
+P17. El renacimiento de Gucci en los años 90 (Sex Sells) fue orquestado por: (Radio)
+P18. Miuccia Prada tiene un doctorado en: (Select)
+P19. Phoebe Philo definió el minimalismo contemporáneo durante su paso por la casa: (Radio)
+P20. ¿Qué diseñador español contemporáneo lanzó una colección famosa llamada 'Léxicon' y vistió a Zendaya como una armadura? (Text)
+
+[Categoría: Vocabulario y Términos Técnicos]
+P21. ¿Qué significa el término 'Prêt-à-porter'? (Radio)
+P22. Un 'Atelier' se refiere a: (Radio)
+P23. ¿Cuál es la definición correcta de 'Toile'? (Select)
+P24. El término 'Trompe l\'œil' en moda significa: (Radio)
+P25. ¿Cómo se le llama a quien confecciona sombreros para la alta moda? (Text)
+P26. ¿Qué términos refieren a siluetas de prendas? (Checkbox)
+P27. ¿Qué es un 'Boutonnière'? (Radio)
+P28. 'Sartorial' proviene del latín 'sartor' y hace referencia a: (Select)
+P29. ¿El 'Lujo Silencioso' o 'Stealth Wealth' se caracteriza por...? (Radio)
+P30. 'Avant-Garde' en la moda se traduce como un estilo: (Radio)
+
+[Categoría: Materiales y Construcción]
+P31. ¿Qué animal produce la fibra tradicional del Cachemir (Cashmere)? (Select)
+P32. El tejido 'Tweed' es el ADN inseparable de la casa: (Radio)
+P33. ¿Qué estampado popularizó Emilio Pucci en los años 60? (Radio)
+P34. Selecciona telas que provienen de la seda: (Checkbox)
+P35. ¿Cómo se llama la técnica tradicional de plisado patentada en 1993 por Issey Miyake? (Text)
+P36. Un tejido 'Jacquard' se diferencia en que: (Radio)
+P37. ¿Qué casa de lujo es mundialmente reconocida por su gabardina resistente al agua y forro a cuadros? (Radio)
+P38. El calzado de suela roja fue introducido por primera vez en 1992 por: (Select)
+P39. El término 'Denim' es una contracción que rinde homenaje a la ciudad de su origen: (Radio)
+P40. El cuero 'Saffiano', resistente y texturizado, fue inventado e introducido por: (Radio)
+
+[Categoría: Eventos, Cultura y Actualidad]
+P41. La Gala del Met se celebra anualmente en: (Radio)
+P42. ¿Quién es el actual editor jefe de Vogue USA desde 1988? (Select)
+P43. ¿Qué ciudad no forma parte del 'Big Four' (Las 4 grandes capitales de la moda)? (Radio)
+P44. ¿Qué casas de moda pertenecen al conglomerado LVMH? (Checkbox)
+P45. ¿El Premio LVMH para Jóvenes Diseñadores de Moda (LVMH Prize) busca celebrar a...? (Text)
+P46. ¿A qué se debe la fascinación de Schiaparelli por insectos y anatomía (ej: vestido langosta)? (Radio)
+P47. 'Antwerp Six' (Los Seis de Amberes) fue un grupo de diseñadores vanguardistas originarios de: (Radio)
+P48. ¿Quién fue la musa inquebrantable de Hubert de Givenchy? (Radio)
+P49. En 2023, ¿quién asumió el papel de Director Creativo de Men's en Louis Vuitton? (Select)
+P50. En tus palabras, ¿por qué crees que la moda se considera una forma de arte y no solo vestimenta? (Textarea)
+
+=== EJEMPLO RESPUESTAS SIMULADAS ===
+Usuario: Participante Anónimo
+- Padre de la alta costura (P01): Charles Frederick Worth
+- Diseñador japonés (P06): Yohji Yamamoto
+- Creador de Le Smoking (P14): Yves Saint Laurent
+- Significado de 'Prêt-à-porter' (P21): Lista para llevar
+- Por qué es arte la moda (P50): "La moda es un reflejo sociológico y cultural que marca la estética de las generaciones, siendo la escultura del tejido sobre el cuerpo humano..."

@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Encuesta de Conocimiento</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="page-wrapper">
+      <header class="main-header">
+        <h1 class="brand-logo">ENCUESTA</h1>
+        <p class="brand-tagline">
+          Demuestra tu conocimiento sobre el fascinante mundo de la Alta Costura.
+        </p>
+      </header>
+
+      <main class="form-container">
+        <form id="luxuryForm" novalidate>
+
+          <!-- SECCIÓN 2: ENCUESTA DE MODA -->
+          <section class="form-section" id="section-survey">
+            <h2 class="section-title">Perfil de Estilo y Preferencias</h2>
+            <p class="section-subtitle">
+              Ayúdanos a personalizar tu experiencia Maison Émeraude. (50
+              Preguntas)
+            </p>
+
+            <div id="survey-container" class="survey-container">
+              <!-- Las 50 preguntas de la encuesta se inyectarán dinámicamente vía app.js -->
+            </div>
+          </section>
+
+          <hr class="section-divider" />
+
+          <!-- SECCIÓN 3: TÉRMINOS Y ENVÍO -->
+          <section class="form-section" id="section-submit">
+            <div class="checkbox-group">
+              <input type="checkbox" id="terms" name="terms" required />
+              <label for="terms"
+                >Acepto los <a href="#">Términos y Condiciones</a> y la Política
+                de Privacidad, confirmando que soy mayor de 18 años.</label
+              >
+            </div>
+            <span class="error-message error-terms" id="error-terms"></span>
+
+            <div class="form-actions">
+              <button type="reset" id="btnReset" class="btn btn-secondary">
+                Limpiar Formulario
+              </button>
+              <button
+                type="submit"
+                id="btnSubmit"
+                class="btn btn-primary"
+                disabled
+              >
+                Enviar Respuestas
+              </button>
+            </div>
+
+            <div id="success-message" class="success-message hidden">
+              ¡Gracias por participar! Tus respuestas demuestran un gran conocimiento y pasión por la moda.
+            </div>
+          </section>
+        </form>
+      </main>
+
+      <footer class="main-footer">
+        <p>&copy; 2026 Maison Émeraude. Todos los derechos reservados.</p>
+      </footer>
+    </div>
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
